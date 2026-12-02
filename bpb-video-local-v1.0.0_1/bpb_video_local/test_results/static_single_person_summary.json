@@ -1,0 +1,53 @@
+{
+  "subject_id": "TEST-1",
+  "frames": 90,
+  "fps": 30.0,
+  "detection_rate": 1.0,
+  "mean_visibility": 0.754,
+  "possible_switches": 0,
+  "ms_per_frame_cpu": 20.4,
+  "joints": {
+    "elbow_L": {
+      "reliable_share": 0.0,
+      "min": null,
+      "max": null,
+      "mean": null
+    },
+    "elbow_R": {
+      "reliable_share": 1.0,
+      "min": 130.3,
+      "max": 140.9,
+      "mean": 136.1
+    },
+    "knee_L": {
+      "reliable_share": 0.711,
+      "min": 169.9,
+      "max": 173.4,
+      "mean": 171.7
+    },
+    "knee_R": {
+      "reliable_share": 1.0,
+      "min": 125.7,
+      "max": 175.7,
+      "mean": 156.2
+    },
+    "hip_L": {
+      "reliable_share": 0.811,
+      "min": 117.5,
+      "max": 124.6,
+      "mean": 122.1
+    },
+    "hip_R": {
+      "reliable_share": 1.0,
+      "min": 100.9,
+      "max": 138.0,
+      "mean": 115.4
+    },
+    "trunk_tilt": {
+      "reliable_share": 1.0,
+      "min": 48.4,
+      "max": 50.9,
+      "mean": 50.2
+    }
+  }
+}

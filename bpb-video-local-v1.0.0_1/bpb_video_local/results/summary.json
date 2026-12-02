@@ -1,0 +1,155 @@
+{
+  "environment": {
+    "code_version": "1.0.0",
+    "utc_time": "2026-12-02T08:31:59Z",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "logical_cpus": 2,
+    "ram_gb": 7.8,
+    "os": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+    "python": "3.11.18",
+    "mediapipe": "0.10.14",
+    "opencv": "4.11.0",
+    "numpy": "1.26.4",
+    "model_complexity": 1,
+    "min_visibility": 0.5,
+    "switch_threshold": 0.15
+  },
+  "fragments": [
+    {
+      "fragment": "fragment1",
+      "file": "fragment1_static.avi",
+      "file_sha256": "684fedcd9cc75695901f9c375da551f307b054e69811ab2d976848e8f15c1547",
+      "decoded_frames_sha256": "eca16713461a5f316fc6a1e4a029e75b33c0f2e13e86c3d75378cf54b10eaaae",
+      "frames": 90,
+      "fps": 30.0,
+      "width": 358,
+      "height": 640,
+      "runs": 5,
+      "detection_share": 1.0,
+      "max_skeletons_per_frame": 1,
+      "mean_visibility": 0.761,
+      "possible_switches": 0,
+      "reliable_share": {
+        "elbow_L": 0.0,
+        "elbow_R": 1.0,
+        "knee_L": 1.0,
+        "knee_R": 1.0,
+        "hip_L": 1.0,
+        "hip_R": 1.0,
+        "trunk_tilt": 1.0
+      },
+      "angle_sd_deg": {
+        "elbow_L": null,
+        "elbow_R": 2.65,
+        "knee_L": 1.36,
+        "knee_R": 22.04,
+        "hip_L": 1.38,
+        "hip_R": 11.68,
+        "trunk_tilt": 0.55
+      },
+      "max_abs_diff_between_runs_deg": 0.0,
+      "identical_decoded_frames_all_runs": true,
+      "model_create_ms": {
+        "mean": 10.8,
+        "sd": 10.8,
+        "per_run": [
+          29.9,
+          6.1,
+          4.7,
+          5.0,
+          8.2
+        ]
+      },
+      "first_frame_inference_ms": {
+        "mean": 97.1,
+        "sd": 20.8,
+        "per_run": [
+          124.9,
+          74.1,
+          79.1,
+          105.9,
+          101.4
+        ]
+      },
+      "steady_inference_ms": {
+        "mean": 26.5,
+        "sd": 3.5,
+        "median": 25.1,
+        "p95": 32.7,
+        "n_frames": 445
+      },
+      "decode_ms": {
+        "mean": 18.07,
+        "sd": 2.16
+      }
+    },
+    {
+      "fragment": "fragment2",
+      "file": "video.avi",
+      "file_sha256": "b73a09ea84c950383e0c354efcca019c33fdc0019850a12cdf00bc1ea827a30b",
+      "decoded_frames_sha256": "44a2e18fa02b13905787bf81f6555b40eebd4bc39afed8ab536fdd4c0079ade8",
+      "frames": 205,
+      "fps": 50.0,
+      "width": 1280,
+      "height": 720,
+      "runs": 5,
+      "detection_share": 1.0,
+      "max_skeletons_per_frame": 1,
+      "mean_visibility": 0.83,
+      "possible_switches": 0,
+      "reliable_share": {
+        "elbow_L": 0.5171,
+        "elbow_R": 0.4293,
+        "knee_L": 1.0,
+        "knee_R": 1.0,
+        "hip_L": 1.0,
+        "hip_R": 1.0,
+        "trunk_tilt": 1.0
+      },
+      "angle_sd_deg": {
+        "elbow_L": 55.61,
+        "elbow_R": 41.51,
+        "knee_L": 7.34,
+        "knee_R": 13.43,
+        "hip_L": 7.47,
+        "hip_R": 6.84,
+        "trunk_tilt": 2.96
+      },
+      "max_abs_diff_between_runs_deg": 0.0,
+      "identical_decoded_frames_all_runs": true,
+      "model_create_ms": {
+        "mean": 6.6,
+        "sd": 1.9,
+        "per_run": [
+          9.6,
+          5.3,
+          5.3,
+          5.4,
+          7.6
+        ]
+      },
+      "first_frame_inference_ms": {
+        "mean": 85.4,
+        "sd": 5.4,
+        "per_run": [
+          85.4,
+          89.3,
+          90.9,
+          76.9,
+          84.7
+        ]
+      },
+      "steady_inference_ms": {
+        "mean": 26.5,
+        "sd": 3.7,
+        "median": 25.6,
+        "p95": 33.4,
+        "n_frames": 1020
+      },
+      "decode_ms": {
+        "mean": 1.34,
+        "sd": 1.07
+      }
+    }
+  ]
+}
